@@ -766,7 +766,7 @@ function fnc_project_color(values, context) {
 
 
 
-function exp_label_Sondergebiete_39_eval_expression(context) {
+function exp_label_Sondergebiete_33_eval_expression(context) {
     // Bezeichnung || ', ' || 'max. Höhe: ' || GH
 
     var feature = context.feature;
